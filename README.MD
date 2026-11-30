@@ -5,7 +5,8 @@
 **Ссылки**
 
 - Дизайн в Figma: ``https://www.figma.com/design/rb20MvQrBvx7MdCW56loMC/Jokes-and-Quotes--Copy-?node-id=3-2&t=tJnThyS0FpF9FEO4-1``
-- Презентация на Google Диске: `[вставь ссылку сюда]`
+- Презентация на Google Диске: ``https://docs.google.com/presentation/d/170M1v7i-YwnRhArrnuECxmwjpzwU7aG_/edit?usp=sharing&ouid=117038449341831802543&rtpof=true&sd=true``
+- Сайт: ``https://jokes-and-quotes-site.vercel.app``
 
 **Особенности**
 
