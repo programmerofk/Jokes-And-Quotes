@@ -4,7 +4,7 @@
 
 **Ссылки**
 
-- Дизайн в Figma: `[https://www.figma.com/design/rb20MvQrBvx7MdCW56loMC/Jokes-and-Quotes--Copy-?node-id=3-2&t=tJnThyS0FpF9FEO4-1]`
+- Дизайн в Figma: ``https://www.figma.com/design/rb20MvQrBvx7MdCW56loMC/Jokes-and-Quotes--Copy-?node-id=3-2&t=tJnThyS0FpF9FEO4-1``
 - Презентация на Google Диске: `[вставь ссылку сюда]`
 
 **Особенности**
